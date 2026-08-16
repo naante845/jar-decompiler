@@ -1,0 +1,6 @@
+﻿# Ignore
+**/bin/
+**/obj/
+publish_tmp/
+dist/
+*.user
